@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog técnico sobre HTML5 donde se explican sus características, etiquetas semánticas y validación.">
+  <title>Blog Técnico | HTML5</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    header, footer {
+      margin-bottom: 30px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin-right: 15px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    article {
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #cccccc;
+    }
+
+    .imagen-articulo {
+      display: block;
+      margin: 15px auto;
+      max-width: 500px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    aside {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #cccccc;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      border-top: 1px solid #cccccc;
+      padding-top: 20px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Encabezado principal del sitio -->
+  <header>
+    <h1>Blog Técnico sobre HTML5</h1>
+    <p>Aprendiendo estructura semántica y buenas prácticas</p>
+
+    <!-- Navegación principal -->
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#articulos">Artículos</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Sección 1: Introducción -->
+    <section id="inicio">
+      <h2>¿Qué es HTML5?</h2>
+      <p>HTML5 es la versión más reciente del lenguaje de marcado HTML utilizado para crear páginas web.</p>
+      <p>Permite estructurar contenido de forma semántica utilizando etiquetas modernas como header, nav, main y section.</p>
+      <p>Además, incorpora soporte para audio, video y gráficos sin necesidad de complementos externos.</p>
+    </section>
+
+    <!-- Sección 2: Artículos -->
+    <section id="articulos">
+      <h2>Artículos sobre HTML5</h2>
+
+      <article>
+        <h3>Historia y evolución de HTML</h3>
+        <p>HTML comenzó como un lenguaje simple para compartir documentos científicos en internet.</p>
+        <img src="images/imagen1.png" alt="Ilustración sobre la evolución del lenguaje HTML" class="imagen-articulo">
+        <p>Con el paso de los años evolucionó hasta HTML5, mejorando la estructura y funcionalidad de la web moderna.</p>
+      </article>
+
+      <article>
+        <h3>Importancia de las etiquetas semánticas</h3>
+        <p>Las etiquetas semánticas describen el significado del contenido, no solo su apariencia visual.</p>
+        <img src="images/semantic.png" alt="Ejemplo visual de estructura semántica en HTML5" class="imagen-articulo">
+        <p>Esto facilita la accesibilidad, mejora el posicionamiento en buscadores y organiza mejor el código.</p>
+      </article>
+
+      <article>
+        <h3>Validación y buenas prácticas</h3>
+        <p>Validar el código HTML garantiza que la estructura cumple con los estándares internacionales del W3C.</p>
+        <img src="images/W3C.png" alt="Proceso de validación de código HTML en el validador W3C" class="imagen-articulo">
+        <p>También es importante mantener una correcta indentación y evitar etiquetas obsoletas.</p>
+      </article>
+
+    </section>
+
+    <!-- Sección 3: Recursos -->
+    <section id="recursos">
+      <h2>Recursos para Aprender HTML5</h2>
+      <p>Existen múltiples plataformas que ofrecen documentación y tutoriales gratuitos sobre HTML5.</p>
+
+      <h3>Sitios recomendados</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org" target="_blank">MDN Web Docs</a></li>
+        <li><a href="https://www.w3schools.com" target="_blank">W3Schools</a></li>
+        <li><a href="https://validator.w3.org" target="_blank">Validador W3C</a></li>
+      </ul>
+
+      <h3>Pasos para validar tu código</h3>
+      <ol>
+        <li>Ingresar al sitio oficial del validador.</li>
+        <li>Subir el archivo index.html.</li>
+        <li>Revisar y corregir los errores detectados.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <!-- Contenido complementario -->
+  <aside>
+    <h2>Sobre este blog</h2>
+    <p>Este blog fue desarrollado como parte de una actividad académica para aplicar el uso correcto de HTML5 semántico.</p>
+    <p>El objetivo es demostrar comprensión de la estructura y jerarquía del contenido.</p>
+
+    <h3>Enlaces adicionales</h3>
+    <ul>
+      <li><a href="https://html.spec.whatwg.org/" target="_blank">Especificación Oficial HTML</a></li>
+      <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+    </ul>
+  </aside>
+
+  <!-- Pie de página -->
+  <footer id="contacto">
+    <p>&copy; 2026 Blog HTML5. Todos los derechos reservados.</p>
+    <p>Contacto: <a href="mailto:contacto@html5blog.com">contacto@html5blog.com</a></p>
+  </footer>
+
+</body>
+</html>
